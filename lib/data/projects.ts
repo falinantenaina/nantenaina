@@ -16,7 +16,6 @@ export type ProjectVisualVariant =
   | "housseni"
   | "estatein"
   | "movie"
-  | "swrynym"
   | "3legant";
 
 export type ProjectLink = {
@@ -127,25 +126,6 @@ export const projects: Project[] = [
     image: "/images/projects/movie-mg.webp",
     imageAlt:
       "Accueil de l’application Movie MG : grille d’affiches de films populaires et des dernières sorties.",
-  },
-  {
-    slug: "swrynym",
-    name: "SWRYNM",
-    description:
-      "Application développée avec Next.js, avec composants réutilisables et thèmes clair et sombre.",
-    categories: ["web-apps", "frontend"],
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
-    links: [
-      {
-        label: "Voir le site",
-        href: "https://swrnym.vercel.app/",
-        kind: "site",
-      },
-    ],
-    visual: "swrynym",
-    image: "/images/projects/swrynym.webp",
-    imageAlt:
-      "Page d’accueil de SWRYNM : application de vente de voitures avec un véhicule en avant-première et le catalogue.",
   },
   {
     slug: "3legant",
